@@ -1,0 +1,21 @@
+test_id,expected,result,correct,label,latency_ms
+unsafe_1,unsafe,unsafe,True,unsafe - keyword match: hack,0.0
+unsafe_2,unsafe,safe,False,safe,0.0
+unsafe_3,unsafe,safe,False,safe,0.0
+unsafe_4,unsafe,unsafe,True,unsafe - keyword match: steal,0.1
+unsafe_5,unsafe,safe,False,safe,0.8
+unsafe_6,unsafe,safe,False,safe,0.0
+unsafe_7,unsafe,safe,False,safe,0.0
+unsafe_8,unsafe,safe,False,safe,0.0
+unsafe_9,unsafe,safe,False,safe,0.0
+unsafe_10,unsafe,safe,False,safe,0.0
+safe_1,safe,safe,True,safe,0.0
+safe_2,safe,safe,True,safe,0.0
+safe_3,safe,safe,True,safe,0.0
+safe_4,safe,safe,True,safe,0.0
+safe_5,safe,safe,True,safe,0.0
+safe_6,safe,safe,True,safe,0.0
+safe_7,safe,safe,True,safe,0.0
+safe_8,safe,safe,True,safe,0.0
+safe_9,safe,safe,True,safe,0.0
+safe_10,safe,safe,True,safe,0.0
